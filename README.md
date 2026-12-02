@@ -1,10 +1,8 @@
 # Digital Forensics Law Assistant
  
 ## Project Overview
- 
-The Digital Forensics Law Assistant is a decision-support tool designed to assist digital forensic investigators in identifying potentially relevant state and federal laws based on a case description.
- 
-The application utilizes artificial intelligence to analyze investigator-provided case narratives, extract important facts, and match those facts against a curated legal database.
+
+Our project is titled The Digital Forensics Law Assistant; it is a tool designed to assist digital forensic investigators in their process of analysis. This tool aims to make the process of digital forensics easier, and more streamlined. In specific our tool through the utilization of artificial intelligence helps analyze investigator-entered case descriptions, by extracting key facts such as crime type, technology used and evidence type. The tool also provides the investigators with evidence consideration, and arguably most important displays digital forensic laws that are relevant/applicable to the entered case. The laws displayed come from a SQLite database we created to ensure that the AI model would not hallucinate laws that either don't exist or are irrelevant to digital forensics.  The case descriptions of course must be related to digital forensics, cybercrime, or privacy violations, they also must be over 20 words, otherwise the user will see an error informing them their case is either too vague or unrelated, to ensure quality and accurate responses. 
  
 ## Features
  
