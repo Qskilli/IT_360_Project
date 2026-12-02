@@ -36,7 +36,8 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
  
 ## Setup Instructions 
 
- The setup is relatively simple and easy, most importantly it is completely free
+ The setup is relatively simple and easy, most importantly it is completely free, obviously the first step is to clone this repository 
+ git clone https://github.com/Qskilli/IT_360_Project.git and then enter the directory using cd IT_360_Project
 
 ### Prerequisites 
 
@@ -44,6 +45,15 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
      Python-3.10 or higher
      Access to the ISU Ollama server (Llama 3.1 model) 
      Valid OLLAMA_API_KEY
+     
+### Installation 
+#### Install the requried Python packages:
+    pip install -r requirments.txt 
+### Configuration 
+#### Create a .env file using .env.example and provide your API key:
+   OLLAMA_API_KEY=YOUR_API_KEY_HERE
+   OLLAMA_BASE_URL=http://sushi.it.ilstu.edu:8080
+   OLLAMA_MODEL=llama3.1:latest
  
 ## Future Enhancements
  
