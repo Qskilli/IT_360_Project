@@ -37,10 +37,10 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
 ## Setup Instructions 
 
  The setup is relatively simple and easy, most importantly it is completely free, 
-  - first step is to clone this repository 
-   -- git clone https://github.com/Qskilli/IT_360_Project.git
-    - enter the directory
-      -- cd IT_360_Project
+  - First step is to clone this repository
+     - git clone https://github.com/Qskilli/IT_360_Project.git
+  - Enter the directory 
+     - cd IT_360_Project
 
 ### Prerequisites 
 
