@@ -33,14 +33,14 @@ Our project is titled The Digital Forensics Law Assistant; it is a tool designed
 ## Project Workflow
  
 Investigator → Streamlit Interface → AI Analysis → Law Database Search → Results Display → Report Generation
+
  
-## Team Members
- 
-Dylan Styczen, Ashley DiDomenico, Quinn Killian
- 
-## Current Status
- 
-Project Planning Phase
+## Setup Instructions 
+
+ The setup is relatively simple and easy, most importantly it is completely free
+   
+   Required dependences: 
+     Streamlit
  
 ## Future Enhancements
  
@@ -48,3 +48,7 @@ Project Planning Phase
 - Improved law matching accuracy
 - PDF report generation
 - User authentication
+
+  ## Team Members
+ 
+Dylan Styczen, Ashley DiDomenico, Quinn Killian
