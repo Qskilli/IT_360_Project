@@ -1,4 +1,4 @@
 The following packages/dependencies are needed 
 
 streamlit
-requests
+requests==2.32.2
