@@ -54,9 +54,9 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
     pip install -r requirments.txt 
 ### Configuration 
 #### Create a .env file using .env.example and provide your API key:
-   OLLAMA_API_KEY=YOUR_API_KEY_HERE
-   OLLAMA_BASE_URL=http://sushi.it.ilstu.edu:8080
-   OLLAMA_MODEL=llama3.1:latest
+   - OLLAMA_API_KEY=YOUR_API_KEY_HERE
+   - OLLAMA_BASE_URL=http://sushi.it.ilstu.edu:8080
+   - OLLAMA_MODEL=llama3.1:latest
  
 ## Future Enhancements
  
