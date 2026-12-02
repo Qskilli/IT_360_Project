@@ -1,0 +1,4 @@
+The following packages/dependencies are needed 
+
+streamlit
+requests
