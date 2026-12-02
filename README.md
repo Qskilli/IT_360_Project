@@ -32,7 +32,7 @@ Our project is titled The Digital Forensics Law Assistant; it is a tool designed
  
 ## Project Workflow
  
-Investigator → Streamlit Interface → AI Analysis → Law Database Search → Results Display → Report Generation
+Investigator → Streamlit Interface → AI Analysis → Law Database Search → Results Display
 
  
 ## Setup Instructions 
@@ -41,6 +41,7 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
    
    Required dependences: 
      Streamlit
+     Llama 3.1 model
  
 ## Future Enhancements
  
