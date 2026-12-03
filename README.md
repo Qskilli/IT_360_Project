@@ -46,6 +46,7 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
 
 #### Before running this project ensure, you have: 
      Python-3.10 or higher
+     Git
      Access to the ISU Ollama server (Llama 3.1 model) 
      Valid OLLAMA_API_KEY
      
@@ -58,7 +59,10 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
    - OLLAMA_BASE_URL=http://sushi.it.ilstu.edu:8080
    - OLLAMA_MODEL=llama3.1:latest
 ### How to Run the tool 
-   - streamlit run app.py
+    python -m streamlit run frontend/app.py
+### Using the tool 
+   - Once the application is running open the browser and insert your case description in the text box and press analyze, after it finishes proccessing the case descriptions the results will be displayed below
+   - Sample prompts can be found in the data folder 
  
 ## Future Enhancements
  
