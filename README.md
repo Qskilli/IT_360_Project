@@ -57,6 +57,8 @@ Investigator → Streamlit Interface → AI Analysis → Law Database Search →
    - OLLAMA_API_KEY=YOUR_API_KEY_HERE
    - OLLAMA_BASE_URL=http://sushi.it.ilstu.edu:8080
    - OLLAMA_MODEL=llama3.1:latest
+### How to Run the tool 
+   - streamlit run app.py
  
 ## Future Enhancements
  
